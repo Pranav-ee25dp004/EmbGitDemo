@@ -2,6 +2,6 @@
 
 
 int main(){
-printf("Hello people!");
+blinkLED();
 return 0;
 }
