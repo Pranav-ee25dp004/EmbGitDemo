@@ -2,7 +2,6 @@
 
 
 int main(){
-
-printf("Hello world!");
+printf("Hello people!");
 return 0;
 }
